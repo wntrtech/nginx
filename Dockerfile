@@ -1,4 +1,4 @@
-FROM nginx:1.31.9-alpine
+FROM nginx:1.31.11-alpine
 
 ARG TZ='Europe/Riga'
 ENV DEFAULT_TZ=${TZ} \
